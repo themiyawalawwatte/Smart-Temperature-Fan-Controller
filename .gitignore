@@ -1,0 +1,19 @@
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.wdb
+
+# Vivado temporary folders
+.Xil/
+.cache/
+.hw/
+.ip_user_files/
+runs/
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# VS Code workspace settings
+.vscode/
